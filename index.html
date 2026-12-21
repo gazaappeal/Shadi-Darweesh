@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-l="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مناشدة شادي يوسف درويش | Appeal from Shadi Darwish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@600;800&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1f2a24; --muted:#5d6a62; --paper:#f7f2ea; --card:#fffdf9; --line:#e6ddcf;
+  --olive:#2f5d46; --olive-2:#3f7a5c; --sand:#efe4d2; --clay:#b5562f; --wa:#1fa855;
+  --r:18px; --shadow:0 1px 2px rgba(31,42,36,.06),0 8px 24px rgba(31,42,36,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+html[data-l=ar] .en, html[data-l=en] .ar{display:none!important}
+h1,h2,h3{line-height:1.3;margin:0}
+html[data-l=ar] h1,html[data-l=ar] h2{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;font-weight:800}
+html[data-l=en] h1,html[data-l=en] h2{font-family:Fraunces,Georgia,serif;font-weight:800;letter-spacing:-.01em}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:10;background:rgba(247,242,234,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--clay)}
+.lang{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font:600 14px "IBM Plex Sans Arabic",sans-serif;color:var(--ink);cursor:pointer}
+
+/* hero */
+.hero{padding:36px 0 8px;text-align:center}
+.kicker{display:inline-block;font-size:13px;font-weight:600;color:var(--olive);background:#e3ecdf;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,6.4vw,42px)}
+.hero p.lead{color:var(--muted);font-size:18px;max-width:560px;margin:14px auto 0}
+.video{margin:26px auto 0;max-width:380px;border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(31,42,36,.22);background:#000;aspect-ratio:480/864}
+.video video{width:100%;height:100%;object-fit:cover}
+.vcap{font-size:14px;color:var(--muted);margin:12px auto 0;max-width:380px}
+.ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:16px;border-radius:999px;padding:13px 22px;border:0;cursor:pointer;font-family:inherit}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(31,168,85,.3)}
+.btn-ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* goal */
+.goal{margin:34px 0 0;background:var(--olive);color:#fff;border-radius:var(--r);padding:24px;display:grid;gap:6px;text-align:center}
+.goal .amt{font:800 44px/1.1 Fraunces,Georgia,serif;letter-spacing:-.02em}
+.goal p{margin:0;opacity:.9}
+
+section{padding:52px 0 0}
+.eyebrow{font-size:13px;font-weight:700;color:var(--clay);letter-spacing:.04em;margin-bottom:6px}
+html[data-l=en] .eyebrow{text-transform:uppercase}
+section h2{font-size:clamp(24px,5vw,32px);margin-bottom:16px}
+
+/* photo */
+figure{margin:0;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+figure img{width:100%}
+figcaption{padding:14px 18px;font-size:15px;color:var(--muted)}
+
+/* story */
+.story p{margin:0 0 16px}
+.story p:first-of-type::first-letter{font-weight:700}
+.pull{border-inline-start:4px solid var(--clay);padding:6px 18px;margin:24px 0;font-size:20px;font-weight:600;color:var(--olive)}
+
+
+/* home gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gallery button{all:unset;cursor:zoom-in;border-radius:14px;overflow:hidden;display:block;background:#ddd}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery .wide{grid-column:1/-1;aspect-ratio:16/7.2}
+.gallery .tall{aspect-ratio:3/4.6}
+.gcap{font-size:14px;color:var(--muted);margin:12px 0 0}
+.lb{position:fixed;inset:0;background:rgba(10,14,12,.92);display:none;place-items:center;z-index:50;padding:16px;cursor:zoom-out}
+.lb.on{display:grid}
+.lb img{max-height:92vh;max-width:100%;border-radius:10px}
+
+
+/* bank */
+.bank{margin-top:18px;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:22px}
+.bank h3{font-size:18px;margin-bottom:4px}
+.bank .sub{font-size:14px;color:var(--muted);margin:0 0 16px}
+.kv{display:grid;gap:10px}
+.kv .it{border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.kv .lbl{font-size:12px;color:var(--muted);font-weight:600}
+.kv .val{font:600 14.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;direction:ltr;unicode-bidi:isolate;word-break:normal;overflow-wrap:break-word;letter-spacing:-.01em}
+html[data-l=ar] .kv .val{text-align:right}
+.cp{flex:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 12px;font:600 13px "IBM Plex Sans Arabic",sans-serif;color:var(--olive);cursor:pointer}
+.cur{display:inline-block;font-size:11px;font-weight:700;background:#e3ecdf;color:var(--olive);border-radius:6px;padding:1px 6px;margin-inline-start:6px}
+
+/* family */
+.family{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:620px){.family{grid-template-columns:repeat(3,1fr)}}
+.person{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.person img{aspect-ratio:1;object-fit:cover;width:100%}
+.person .b{padding:12px 14px 14px}
+.person h3{font-size:17px}
+.age{font-size:13px;color:var(--clay);font-weight:600}
+.person p{margin:6px 0 0;font-size:14px;line-height:1.6;color:var(--muted)}
+
+/* needs */
+.needs{display:grid;gap:10px}
+.need{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.need .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.need h3{font-size:16px}
+.need .v{font:700 17px Fraunces,Georgia,serif;color:var(--olive);white-space:nowrap}
+.need p{margin:4px 0 10px;font-size:14px;color:var(--muted);line-height:1.6}
+.track{height:8px;border-radius:99px;background:var(--sand);overflow:hidden}
+.fill{height:100%;background:var(--olive-2);border-radius:99px}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* help */
+.steps{display:grid;gap:10px;counter-reset:s;padding:0;margin:0;list-style:none}
+.steps li{background:var(--card);border-radius:14px;padding:14px 18px 14px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:flex-start}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--sand);color:var(--olive);font-weight:700;display:grid;place-items:center}
+.contact{margin-top:18px;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:22px;display:grid;gap:18px;text-align:center}
+.num{font:700 24px/1 "IBM Plex Sans Arabic",sans-serif;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#qr{display:grid;place-items:center}
+#qr img,#qr canvas{border:10px solid #fff;border-radius:12px;box-shadow:var(--shadow)}
+.qrcap{font-size:13px;color:var(--muted);margin-top:-6px}
+.toast{position:fixed;inset-inline:0;bottom:22px;margin:auto;width:max-content;background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font-size:14px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:none}
+
+footer{margin:56px 0 0;padding:36px 0 48px;background:var(--olive);color:#fff;text-align:center}
+footer h2{font-size:26px;margin-bottom:8px}
+footer p{margin:0 auto;max-width:520px;opacity:.9}
+.fixed-wa{position:fixed;bottom:18px;inset-inline-end:18px;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:20}
+.fixed-wa svg{width:28px;height:28px}
+
+.hero-img{margin:26px auto 0;max-width:420px;border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(31,42,36,.22)}
+.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.needs-grid{display:grid;gap:12px}
+.ng{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.ng h3{font-size:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.ng h3 .ic{width:30px;height:30px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-size:16px;flex:none}
+.ng ul{margin:0;padding-inline-start:20px;color:var(--muted);font-size:15px;line-height:1.8}
+.person .needs-mini{margin-top:8px;font-size:13px;color:var(--clay);font-weight:600}
+.family.three{grid-template-columns:repeat(2,1fr)}
+@media(min-width:620px){.family.three{grid-template-columns:repeat(3,1fr)}}
+.bank{margin-top:18px;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:22px}
+.bank h3{font-size:18px;margin-bottom:4px}
+.bank .sub{font-size:14px;color:var(--muted);margin:0 0 16px}
+.kv{display:grid;gap:10px}
+.kv .it{border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.kv .lbl{font-size:12px;color:var(--muted);font-weight:600}
+.kv .val{font:600 14.5px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;direction:ltr;unicode-bidi:isolate;word-break:normal;overflow-wrap:break-word;letter-spacing:-.01em}
+html[data-l=ar] .kv .val{text-align:right}
+.cp{flex:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 12px;font:600 13px "IBM Plex Sans Arabic",sans-serif;color:var(--olive);cursor:pointer}
+.cur{display:inline-block;font-size:11px;font-weight:700;background:#e3ecdf;color:var(--olive);border-radius:6px;padding:1px 6px;margin-inline-start:6px}
+.pending{border:2px dashed var(--clay);background:#fbeee7;color:var(--clay);border-radius:14px;padding:14px 18px;font-weight:600;font-size:14px;text-align:center;margin-top:18px}
+[hidden]{display:none!important}
+.sub-h{font-size:16px;margin:22px 0 10px;color:var(--olive)}
+.family.kids{grid-template-columns:repeat(3,1fr);gap:8px}
+@media(min-width:620px){.family.kids{grid-template-columns:repeat(5,1fr)}}
+.person.sm .b{padding:8px 10px 10px}
+.person.sm h3{font-size:14px}
+.person.sm .age{font-size:12px}
+.person.sm p{font-size:12px;line-height:1.5;margin-top:4px}
+.ng.urgent{border-inline-start:4px solid var(--clay)}
+
+.memorial{background:#26302b;color:#f3efe7;border-radius:var(--r);padding:22px 22px 18px}
+.memorial h2{color:#fff}
+.memorial .eyebrow{color:#e0a184}
+.memorial ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.memorial li{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:15px}
+.memorial p{opacity:.85;margin:14px 0 0;font-size:15px}
+.wallets{margin-top:18px;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:22px}
+.wallets h3{font-size:18px;margin-bottom:4px}
+.wgrid{display:grid;gap:10px;margin-top:14px}
+.wal{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.wal .logo{width:66px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--sand);overflow:hidden;font:700 12px/1.1 "IBM Plex Sans Arabic",sans-serif;color:var(--olive);text-align:center}
+.wal .logo img{width:100%;height:100%;object-fit:contain;background:#fff;border-radius:10px}
+.wal .info{flex:1;min-width:0}
+.wal .nm{font-weight:700;font-size:15px}
+.wal .no{font:600 16px ui-monospace,Menlo,Consolas,monospace;direction:ltr;unicode-bidi:isolate}
+html[data-l=ar] .wal .no{text-align:right}
+.family.two{grid-template-columns:repeat(2,1fr)}
+.mart{display:flex;gap:14px;align-items:center;margin:14px 0 4px}
+.mart img{width:96px;height:96px;border-radius:50%;object-fit:cover;filter:grayscale(.35);border:3px solid rgba(255,255,255,.25);flex:none}
+.mart .n{font-weight:700;font-size:17px;color:#fff}
+.mart .d{font-size:14px;opacity:.8}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gallery button{all:unset;cursor:zoom-in;border-radius:12px;overflow:hidden;display:block;background:#ddd;aspect-ratio:3/4}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.sens{position:relative;border-radius:14px;overflow:hidden}
+.sens .gallery img{filter:blur(22px) saturate(.6)}
+.sens.open .gallery img{filter:none}
+.sens .veil{position:absolute;inset:0;display:grid;place-items:center;background:rgba(31,42,36,.35);z-index:2}
+.sens.open .veil{display:none}
+.veil button{border:0;border-radius:999px;background:#fff;color:var(--ink);font:700 15px "IBM Plex Sans Arabic",sans-serif;padding:12px 20px;cursor:pointer;box-shadow:var(--shadow);max-width:85%;text-align:center;line-height:1.5}
+.lb{position:fixed;inset:0;background:rgba(10,14,12,.92);display:none;place-items:center;z-index:50;padding:16px;cursor:zoom-out}
+.lb.on{display:grid}.lb img{max-height:92vh;max-width:100%;border-radius:10px}
+.sub-h{font-size:17px;margin:22px 0 10px;color:var(--olive)}
+.memorial figure{margin:16px 0 0;background:transparent;box-shadow:none}
+.memorial figcaption{color:#f3efe7;opacity:.85;padding:8px 0 0}
+.memorial figure img{border-radius:12px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.93 9.93 0 0 0-8.5 15.06L2 22l5.07-1.5A9.94 9.94 0 1 0 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.01.89.9-2.93-.2-.31a8.19 8.19 0 1 1 6.79 3.68Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.18 3.69c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.66-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+</svg>
+
+<header class="bar"><div class="wrap">
+  <div class="brand"><span class="dot"></span><span id="brandName"><span class="ar">عائلة من مخيم النصيرات</span><span class="en">A family from Nuseirat camp</span></span></div>
+  <button class="lang" id="lang" type="button"><span class="ar">English</span><span class="en">العربية</span></button>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="kicker"><span class="ar">مناشدة شادي يوسف درويش · غزة</span><span class="en">An appeal from Shadi Yousef Darwish · Gaza</span></span>
+    <h1><span class="ar">كنت أبني البيوت للناس… حتى قُصف بيتنا فوق رؤوسنا ونحن نائمون</span><span class="en">I built homes for others… until ours was bombed over our heads as we slept</span></h1>
+    <p class="lead"><span class="ar">في ليلة واحدة فقدنا أبي وأمي وأخي وأطفاله، وطفليّ يوسف وكنزي. نجونا جرحى، ونعيش اليوم في خيمة، ونحتاج من يساعدنا على علاج من بقي.</span><span class="en">In a single night we lost my father, my mother, my brother and his children, and my two children, Yousef and Kenzi. We survived wounded, we now live in a tent, and we need help to treat those who are left.</span></p>
+    <div class="hero-img"><img src="hero.jpg" alt=""></div>
+    <p class="vcap"><span class="ar">عائلتنا قبل الحرب.</span><span class="en">Our family before the war.</span></p>
+    <div class="ctas">
+      <a class="btn btn-wa" data-wa href="#contact" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span class="ar">تواصل معنا للتبرع</span><span class="en">Message us to donate</span></a>
+      <a class="btn btn-ghost" href="#bank"><span class="ar">طرق التبرع</span><span class="en">Ways to donate</span></a>
+    </div>
+  </div>
+
+  <div class="goal" id="goal" hidden>
+    <span class="ar">هدفنا</span><span class="en">Our goal</span>
+    <div class="amt" id="goalAmt"></div>
+    <p><span class="ar">لعلاج زوجتي وابني، وتأمين حياة كريمة لأطفالي بعد أن فقدنا كل شيء.</span><span class="en">To treat my wife and son, and give my children a life with dignity after we lost everything.</span></p>
+  </div>
+
+  <section id="story" class="story">
+    <div class="eyebrow"><span class="ar">قصتنا</span><span class="en">Our story</span></div>
+    <h2><span class="ar">فتحنا بيتنا للنازحين… ثم صار بيتنا قبراً لأحبّتنا</span><span class="en">We opened our home to the displaced… then our home became our loved ones' grave</span></h2>
+    <div class="ar">
+      <p>كنت مقاول بناء. قضيت عمري أبني البيوت للناس، وأعرف معنى أن يكون للإنسان سقف يحميه.</p>
+      <p>في بداية الحرب فتحنا أبواب بيتنا في مخيم النصيرات للنازحين، واستقبلنا كل من لم يجد مأوى. ثم جاء دورنا. نزحنا إلى الزوايدة، ثم إلى دير البلح، ثم إلى خان يونس، ثم إلى رفح. وحين دخل الجيش رفح، عدنا إلى بيتنا، إلى المكان الذي ظننّاه آخر ما تبقّى لنا من أمان.</p>
+      <p>وفي ليلة، ونحن نائمون، قُصف البيت فوق رؤوسنا.</p>
+      <p class="pull">في ليلة واحدة فقدنا أبي وأمي، وأخي وزوجته وولديه، وابنة أخي، وزوجة أخي الآخر، وابني يوسف، وابنتي كنزي.</p>
+      <p>خرجنا من تحت الركام جرحى، كلنا. لم يبقَ لنا من البيت شيء، ومن العائلة إلا من نجا.</p>
+      <p>اليوم أعيش مع زوجتي وأبنائي في خيمة. زوجتي مصابة في رأسها وعينها، وتحتاج علاجاً مستمراً. وابني محمد، ابن الثلاث سنوات، مصاب في يده اليمنى، ويحتاج عمليات في الأوتار والأعصاب، وعمليات تجميل، وعلاجاً طبيعياً طويلاً، حتى يستطيع أن يستخدم يده من جديد. وأنا الذي كنت أبني البيوت، لم أعد أستطيع العمل بعد إصابتي.</p>
+      <p>لا نطلب أن يعود ما فقدناه، فلا أحد يستطيع أن يعيده. نطلب فقط أن نعالج من بقي، وأن يعيش أطفالي بكرامة. كل مساهمة منكم، مهما كانت صغيرة، تعني لنا الحياة.</p>
+    </div>
+    <div class="en">
+      <p>I was a building contractor. I spent my life building homes for other people, and I know what it means to have a roof over your head.</p>
+      <p>When the war began, we opened the doors of our home in Nuseirat camp to the displaced and took in everyone who had nowhere to go. Then it was our turn. We fled to Al-Zawayda, then to Deir al-Balah, then to Khan Younis, then to Rafah. When the army entered Rafah, we returned home, to the one place we believed was still safe.</p>
+      <p>Then one night, while we were asleep, our house was bombed over our heads.</p>
+      <p class="pull">In a single night we lost my father and my mother, my brother, his wife and their two sons, my niece, my other brother's wife, my son Yousef, and my daughter Kenzi.</p>
+      <p>We crawled out of the rubble, every one of us wounded. Nothing was left of the house, and of the family only those who survived.</p>
+      <p>Today I live in a tent with my wife and children. My wife was injured in her head and her eye and needs ongoing treatment. My son Mohammed, just three years old, was injured in his right hand and needs surgery on his tendons and nerves, reconstructive surgery and long physiotherapy so he can use his hand again. And I, who used to build homes, can no longer work since my injury.</p>
+      <p>We are not asking for what we lost to be returned; no one can return it. We only ask to treat those who are left and to let my children live with dignity. Every contribution, however small, means life to us.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><span class="ar">تعرّفوا علينا</span><span class="en">Meet us</span></div>
+    <h2><span class="ar">من نجا منا</span><span class="en">Those of us who survived</span></h2>
+    <div class="family two">
+      <div class="person"><img src="shadi.jpg" alt=""><div class="b">
+        <h3><span class="ar">شادي يوسف محمد درويش</span><span class="en">Shadi Yousef Mohammed Darwish</span></h3>
+        <div class="age"><span class="ar">الأب · 44 عاماً</span><span class="en">Father · 44</span></div>
+        <p><span class="ar">مقاول بناء، أصيب في القصف ولم يعد يستطيع العمل.</span><span class="en">A building contractor, injured in the strike and no longer able to work.</span></p></div></div>
+      <div class="person"><img src="diala.jpg" alt=""><div class="b">
+        <h3><span class="ar">ديالا شادي درويش</span><span class="en">Diala Shadi Darwish</span></h3>
+        <div class="age"><span class="ar">14 عاماً</span><span class="en">14 years old</span></div>
+        <p><span class="ar">نجت من القصف، وفقدت أخاها وأختها وجدّيها في ليلة واحدة.</span><span class="en">Survived the strike, and lost her brother, sister and grandparents in one night.</span></p></div></div>
+      <div class="person"><img src="mohammed.jpg" alt=""><div class="b">
+        <h3><span class="ar">محمد شادي درويش</span><span class="en">Mohammed Shadi Darwish</span></h3>
+        <div class="age"><span class="ar">3 سنوات</span><span class="en">3 years old</span></div>
+        <p><span class="ar">أصيب في يده اليمنى، ويحتاج عمليات في الأوتار والأعصاب وعلاجاً طبيعياً.</span><span class="en">Injured in his right hand; needs tendon and nerve surgery and physiotherapy.</span></p></div></div>
+      <div class="person"><img src="massa.jpg" alt=""><div class="b">
+        <h3><span class="ar">ماسة شادي درويش</span><span class="en">Massa Shadi Darwish</span></h3>
+        <div class="age"><span class="ar">7 سنوات</span><span class="en">7 years old</span></div>
+        <p><span class="ar">نجت من القصف، وتعيش اليوم مع عائلتها في خيمة.</span><span class="en">Survived the strike and now lives with her family in a tent.</span></p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="memorial">
+      <div class="eyebrow"><span class="ar">في ذكراهم</span><span class="en">In their memory</span></div>
+      <h2><span class="ar">رحلوا في ليلة واحدة</span><span class="en">Taken in a single night</span></h2>
+      <div class="mart"><img src="yousef.jpg" alt=""><div><div class="n"><span class="ar">الشهيد يوسف شادي درويش</span><span class="en">Yousef Shadi Darwish</span></div><div class="d"><span class="ar">ابني · مواليد 14/7/2016</span><span class="en">My son · born 14 July 2016</span></div></div></div>
+      <div class="mart"><img src="kenzi.jpg" alt=""><div><div class="n"><span class="ar">الشهيدة كنزي شادي درويش</span><span class="en">Kenzi Shadi Darwish</span></div><div class="d"><span class="ar">ابنتي · مواليد 29/4/2014</span><span class="en">My daughter · born 29 April 2014</span></div></div></div>
+      <figure><img src="kids-before.jpg" alt=""><figcaption><span class="ar">كنزي ويوسف مع أختيهما قبل الحرب، بقمصان كُتب عليها «قلب البابا».</span><span class="en">Kenzi and Yousef with their sisters before the war, in hoodies that read “Daddy's heart”.</span></figcaption></figure>
+      <ul>
+        <li><span class="ar">أبي</span><span class="en">My father</span></li><li><span class="ar">أمي</span><span class="en">My mother</span></li><li><span class="ar">أخي</span><span class="en">My brother</span></li>
+        <li><span class="ar">زوجة أخي</span><span class="en">My brother's wife</span></li><li><span class="ar">ولدا أخي</span><span class="en">My brother's two sons</span></li>
+        <li><span class="ar">ابنة أخي</span><span class="en">My niece</span></li><li><span class="ar">زوجة أخي الآخر</span><span class="en">My other brother's wife</span></li>
+        
+      </ul>
+      <p><span class="ar">رحمهم الله، وجعل ما تقدّمونه لمن بقي صدقة جارية عنهم.</span><span class="en">May God have mercy on them, and may what you give to those who remain be an ongoing charity in their name.</span></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow"><span class="ar">ما بقي بعد تلك الليلة</span><span class="en">What that night left behind</span></div>
+    <h2><span class="ar">البيت الذي صار ركاماً</span><span class="en">The home that became rubble</span></h2>
+    <figure><img src="house.jpg" alt="شادي أمام ركام بيته"><figcaption><span class="ar">شادي يقف أمام ركام بيته في مخيم النصيرات. هنا كانت العائلة نائمة حين سقط البيت فوق رؤوسها، وهنا رحل أبوه وأمه وطفلاه يوسف وكنزي.</span><span class="en">Shadi standing before the rubble of his home in Nuseirat camp. This is where the family was sleeping when the house fell on them, and where he lost his parents and his children Yousef and Kenzi.</span></figcaption></figure>
+
+    <h3 class="sub-h"><span class="ar">يد محمد الصغيرة</span><span class="en">Mohammed's small hand</span></h3>
+    <p><span class="ar">محمد عمره ثلاث سنوات فقط. خرج من تحت الركام ويده اليمنى مهشّمة: كسور في الأصابع تظهر في صورة الأشعة، وجروح عميقة، وعمليات خياطة وتثبيت بأسلاك معدنية. وما زال أمامه طريق طويل من عمليات الأوتار والأعصاب، وعمليات التجميل، والعلاج الطبيعي، حتى يستطيع أن يمسك قلماً أو لعبة من جديد.</span><span class="en">Mohammed is only three. He was pulled from the rubble with his right hand shattered: fractured fingers visible on the X-ray, deep wounds, stitches and metal pins. A long road still lies ahead of him, with tendon and nerve surgery, reconstructive surgery and physiotherapy, before he can hold a pencil or a toy again.</span></p>
+    <div class="sens" id="sens">
+      <div class="veil"><button type="button" id="reveal"><span class="ar">صور طبية مؤلمة لجروح طفل. اضغط للعرض</span><span class="en">Painful medical photos of a child's wounds. Tap to view</span></button></div>
+      <div class="gallery">
+        <button type="button"><img src="w1.jpg" alt=""></button>
+        <button type="button"><img src="w2.jpg" alt=""></button>
+        <button type="button"><img src="w3.jpg" alt=""></button>
+        <button type="button"><img src="w4.jpg" alt=""></button>
+        <button type="button"><img src="w5.jpg" alt=""></button>
+        <button type="button"><img src="w6.jpg" alt=""></button>
+      </div>
+    </div>
+    <p class="note"><span class="ar">نشرنا هذه الصور بموافقة العائلة، ليعرف المتبرع حجم الإصابة الحقيقي. والتقارير الطبية متاحة عند الطلب.</span><span class="en">We share these photos with the family's consent so donors can see the true extent of the injury. Medical reports are available on request.</span></p>
+  </section>
+
+  <section>
+    <div class="eyebrow"><span class="ar">احتياجاتنا</span><span class="en">What we need</span></div>
+    <h2><span class="ar">أين سيذهب دعمكم</span><span class="en">Where your support goes</span></h2>
+    <div class="needs-grid">
+      <div class="ng urgent"><h3><span class="ic">✋</span><span class="ar">علاج يد محمد</span><span class="en">Mohammed's hand</span></h3><ul>
+        <li><span class="ar">عمليات في الأوتار والأعصاب</span><span class="en">Tendon and nerve surgery</span></li>
+        <li><span class="ar">عمليات تجميل</span><span class="en">Reconstructive surgery</span></li>
+        <li><span class="ar">علاج طبيعي طويل</span><span class="en">Long-term physiotherapy</span></li></ul></div>
+      <div class="ng urgent"><h3><span class="ic">🩺</span><span class="ar">علاج زوجتي</span><span class="en">My wife's treatment</span></h3><ul>
+        <li><span class="ar">علاج إصابة الرأس والعين ومتابعتها</span><span class="en">Treatment and follow-up for her head and eye injuries</span></li></ul></div>
+      <div class="ng"><h3><span class="ic">⛺</span><span class="ar">الحياة في الخيمة</span><span class="en">Life in the tent</span></h3><ul>
+        <li><span class="ar">الطعام والماء</span><span class="en">Food and water</span></li>
+        <li><span class="ar">ملابس وأغطية شتوية</span><span class="en">Winter clothes and blankets</span></li>
+        <li><span class="ar">مستلزمات الحياة اليومية</span><span class="en">Daily necessities</span></li></ul></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="eyebrow"><span class="ar">كيف تساعد</span><span class="en">How to help</span></div>
+    <h2><span class="ar">ثلاث طرق للمساعدة</span><span class="en">Three ways to help</span></h2>
+    <ol class="steps">
+      <li><div><strong><span class="ar">تبرّع</span><span class="en">Donate</span></strong><br><span class="ar">حوّل مباشرة إلى حساب العائلة البنكي، أو إلى محفظة بال باي أو جوال باي، أو راسلنا على واتساب.</span><span class="en">Transfer directly to the family's bank account or e-wallet, or message us on WhatsApp.</span></div></li>
+      <li><div><strong><span class="ar">شارك الصفحة</span><span class="en">Share this page</span></strong><br><span class="ar">أرسلها لأصدقائك وعائلتك، فكل مشاركة قد توصلنا إلى من يستطيع المساعدة.</span><span class="en">Send it to friends and family; every share can reach someone who can help.</span></div></li>
+      <li><div><strong><span class="ar">ادعُ لنا</span><span class="en">Keep us in your prayers</span></strong><br><span class="ar">دعاء صادق لمن رحلوا، وبالشفاء لمن بقي، يعني لنا الكثير.</span><span class="en">A sincere prayer for those we lost, and for the healing of those who remain, means a lot to us.</span></div></li>
+    </ol>
+
+    <div class="bank" id="bank" hidden>
+      <h3><span class="ar">التبرع بالتحويل البنكي</span><span class="en">Donate by bank transfer</span></h3>
+      <p class="sub"><span class="ar">يمكنك التحويل مباشرة إلى حساب العائلة من أي بنك في العالم.</span><span class="en">You can transfer directly to the family's account from any bank worldwide.</span></p>
+      <div class="kv" id="kv"></div>
+      <p class="note"><span class="ar">بعد التحويل، يسعدنا أن تراسلنا على واتساب لنشكرك ونؤكد وصول تبرعك.</span><span class="en">After transferring, please message us on WhatsApp so we can thank you and confirm it arrived.</span></p>
+    </div>
+
+    <div class="wallets" id="wallets" hidden>
+      <h3><span class="ar">المحافظ الإلكترونية</span><span class="en">E-wallets</span></h3>
+      <p class="sub"><span class="ar">للتحويل من داخل فلسطين عبر تطبيق بال باي أو جوال باي.</span><span class="en">For transfers from inside Palestine, using the PalPay or Jawwal Pay app.</span></p>
+      <div class="wgrid" id="wgrid"></div>
+    </div>
+
+    <div class="contact" id="contactBox" hidden>
+      <div><div style="font-size:14px;color:var(--muted)"><span class="ar">رقم الواتساب</span><span class="en">WhatsApp number</span></div><div class="num" id="num"></div></div>
+      <div class="row">
+        <a class="btn btn-wa" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span class="ar">افتح واتساب</span><span class="en">Open WhatsApp</span></a>
+        <a class="btn btn-ghost" id="ig" href="#" target="_blank" rel="noopener" hidden><span class="ar">إنستغرام</span><span class="en">Instagram</span></a>
+        <a class="btn btn-ghost" id="fb" href="#" target="_blank" rel="noopener" hidden><span class="ar">فيسبوك</span><span class="en">Facebook</span></a>
+        <button class="btn btn-ghost" type="button" id="copyNum"><span class="ar">نسخ الرقم</span><span class="en">Copy number</span></button>
+      </div>
+      <div id="qr"></div>
+      <div class="qrcap"><span class="ar">امسح الرمز بكاميرا هاتفك لفتح محادثة واتساب</span><span class="en">Scan with your phone camera to open a WhatsApp chat</span></div>
+    </div>
+
+    <div class="pending" id="pending" hidden></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <h2><span class="ar">شكراً لكم من القلب</span><span class="en">Thank you, from our hearts</span></h2>
+  <p><span class="ar">شكراً لكل من قرأ قصتنا، وتبرّع، وشارك، ودعا لنا.</span><span class="en">Thank you to everyone who read our story, gave, shared and prayed for us.</span></p>
+</div></footer>
+
+<a class="fixed-wa" data-wa href="#contact" target="_blank" rel="noopener" aria-label="WhatsApp" style="color:#fff" hidden><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+<div class="lb" id="lb"><img alt=""></div>
+
+<script src="data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),sens=document.getElementById('sens');
+document.getElementById('reveal').onclick=()=>sens.classList.add('open');
+document.querySelectorAll('.gallery button').forEach(x=>x.onclick=()=>{if(x.closest('.sens')&&!sens.classList.contains('open'))return;lbi.src=x.querySelector('img').src;lb.classList.add('on')});
+lb.onclick=()=>lb.classList.remove('on');
+const D=(typeof PAGE_DATA!=='undefined')?PAGE_DATA:{};
+const root=document.documentElement, $=id=>document.getElementById(id);
+function setLang(l){root.dataset.l=l;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}}
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+setLang(saved||((navigator.language||'').toLowerCase().startsWith('ar')?'ar':'en'));
+$('lang').onclick=()=>setLang(root.dataset.l==='ar'?'en':'ar');
+const toast=$('toast');function show(t){toast.textContent=t;toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),1800)}
+async function copy(v){const ar=root.dataset.l==='ar';try{await navigator.clipboard.writeText(v);show(ar?'تم النسخ':'Copied')}catch(e){show(v)}}
+const clean=s=>String(s||'').replace(/\s+/g,'');
+const group=s=>clean(s).replace(/(.{4})/g,'$1 ').trim();
+let missing=false;const miss=[];
+// goal
+if(clean(D.goal)){$('goal').hidden=false;$('goalAmt').textContent='$'+Number(clean(D.goal)).toLocaleString('en-US')}
+// whatsapp
+const wa=clean(D.whatsapp).replace(/^\+/,'').replace(/^00/,'');
+if(wa){
+  const url='https://wa.me/'+wa;
+  document.querySelectorAll('[data-wa]').forEach(a=>{a.href=url;a.hidden=false});
+  $('contactBox').hidden=false;
+  $('num').textContent='+'+wa;
+  $('copyNum').onclick=()=>copy('+'+wa);
+  try{new QRCode($('qr'),{text:url,width:160,height:160,colorDark:'#1f2a24',colorLight:'#ffffff'})}catch(e){}
+}else{missing=true;miss.push(['رقم الواتساب','WhatsApp number']);document.querySelectorAll('.btn[data-wa]').forEach(a=>a.removeAttribute('target'))}
+if(D.instagram){$('ig').href=D.instagram;$('ig').hidden=false}
+if(D.facebook){$('fb').href=D.facebook;$('fb').hidden=false}
+// bank
+const rows=[
+  ['اسم صاحب الحساب','Account holder',D.bankHolder,D.bankHolder,''],
+  ['البنك','Bank',D.bankName,D.bankName,''],
+  ['رمز SWIFT','SWIFT / BIC',clean(D.swift),clean(D.swift),''],
+  ['IBAN بالدولار','IBAN (US dollars)',clean(D.ibanUSD),group(D.ibanUSD),'USD'],
+  ['IBAN باليورو','IBAN (euros)',clean(D.ibanEUR),group(D.ibanEUR),'EUR'],
+  ['IBAN بالشيكل','IBAN (shekels)',clean(D.ibanILS),group(D.ibanILS),'ILS'],
+].filter(r=>r[2]);
+const hasIban=rows.some(r=>r[4]);
+if(hasIban){
+  $('bank').hidden=false;
+  $('kv').innerHTML=rows.map(r=>`<div class="it"><div><div class="lbl"><span class="ar">${r[0]}</span><span class="en">${r[1]}</span>${r[4]?`<span class="cur">${r[4]}</span>`:''}</div><div class="val">${r[3]}</div></div><button class="cp" type="button" data-copy="${r[2]}"><span class="ar">نسخ</span><span class="en">Copy</span></button></div>`).join('');
+  document.querySelectorAll('[data-copy]').forEach(btn=>btn.onclick=()=>copy(btn.dataset.copy));
+}
+// wallets
+const wl=[['palpay','بال باي','PalPay',D.palpay],['jawwalpay','جوال باي','Jawwal Pay',D.jawwalpay]].filter(w=>clean(w[3]));
+if(wl.length){
+  $('wallets').hidden=false;
+  $('wgrid').innerHTML=wl.map(w=>`<div class="wal"><div class="logo"><img src="${w[0]}.png" alt="${w[2]}" onerror="this.replaceWith(document.createTextNode('${w[2]}'))"></div><div class="info"><div class="nm"><span class="ar">${w[1]}</span><span class="en">${w[2]}</span></div><div class="no">${clean(w[3])}</div>${D.walletHolder?`<div style="font-size:13px;color:var(--muted)">${D.walletHolder}</div>`:''}</div><button class="cp" type="button" data-copy="${clean(w[3])}"><span class="ar">نسخ</span><span class="en">Copy</span></button></div>`).join('');
+}
+document.querySelectorAll('[data-copy]').forEach(btn=>btn.onclick=()=>copy(btn.dataset.copy));
+if(!hasIban&&!wl.length){document.querySelectorAll('a[href="#bank"]').forEach(a=>a.hidden=true)}
+if(!hasIban&&wl.length){document.querySelectorAll('a[href="#bank"]').forEach(a=>a.href='#wallets')}
+if(D.familyAr){$('brandName').innerHTML='<span class="ar">'+D.familyAr+'</span><span class="en">'+(D.familyEn||D.familyAr)+'</span>'}
+$('pending').hidden=!missing;
+if(missing)$('pending').innerHTML='<span class="ar">مسودة: بانتظار '+miss.map(m=>m[0]).join('، ')+'</span><span class="en">Draft: still waiting for '+miss.map(m=>m[1]).join(', ')+'</span>';
+</script>
+</body>
+</html>
